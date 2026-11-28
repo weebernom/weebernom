@@ -35,7 +35,7 @@ I build things and then try to break them. Right now that means an LLM-driven pe
 
 ## 🎓 Certifications
 
-Google Foundations of Cybersecurity · LearnQuest Linux Fundamentals · UC Davis SQL for Data Science
+Cybrixen Certified Cyber Ready (CCCR) · Google Foundations of Cybersecurity · LearnQuest Linux Fundamentals · UC Davis SQL for Data Science
 
 ---
 
