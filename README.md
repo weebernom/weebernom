@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=weebernom&theme=neon&style=aura" alt="Momin GitHub profile hero" width="100%">
+</p>
+
 ### Momin
 
 Cybersecurity student at GIKI (BS '29). Former AI/LLM Team Lead intern at QuantumLogics.
@@ -29,6 +33,15 @@ I build things and then try to break them. Right now that means an LLM-driven pe
 ## 🎓 Certifications
 
 Google Foundations of Cybersecurity · LearnQuest Linux Fundamentals · UC Davis SQL for Data Science
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=weebernom&theme=neon&style=aura" alt="GitHub stats" width="100%">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=weebernom&theme=neon&style=aura" alt="Contribution heatmap" width="100%">
+</p>
 
 ---
 
