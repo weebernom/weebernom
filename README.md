@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=weebernom&theme=neon&style=aura" alt="Momin GitHub profile hero" width="100%">
+  <img src="./assets/terminal.svg" alt="weebernom@kali terminal: whoami, projects and Nightcrawler status" width="100%">
 </p>
 
 ### Momin
@@ -39,31 +39,35 @@ Google Foundations of Cybersecurity · LearnQuest Linux Fundamentals · UC Davis
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=weebernom&theme=neon&style=aura" alt="GitHub stats" width="100%">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=weebernom&theme=neon&style=aura" alt="Contribution heatmap" width="100%">
+  <img src="https://github-readme-stats.vercel.app/api?username=weebernom&show_icons=true&include_all_commits=true&custom_title=root%40weebernom%3A~%23%20stats&bg_color=050a06&title_color=00ff41&text_color=b6ffc4&icon_color=00ff41&ring_color=00ff41&border_color=1f5f2e&border_radius=8" alt="GitHub stats" height="170">
+  <img src="https://streak-stats.demolab.com?user=weebernom&background=050a06&border=1f5f2e&stroke=1f5f2e&ring=00ff41&fire=00ff41&currStreakNum=00ff41&sideNums=00ff41&currStreakLabel=b6ffc4&sideLabels=b6ffc4&dates=4d8f5a&border_radius=8" alt="Contribution streak" height="170">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/weebernom/weebernom/output/snake.svg" alt="Contribution snake" width="100%">
 </p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-000000?style=flat&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-050a06?style=flat-square&logo=python&logoColor=00ff41&labelColor=050a06)
+![C++](https://img.shields.io/badge/C++-050a06?style=flat-square&logo=c%2B%2B&logoColor=00ff41&labelColor=050a06)
+![Go](https://img.shields.io/badge/Go-050a06?style=flat-square&logo=go&logoColor=00ff41&labelColor=050a06)
+![JavaScript](https://img.shields.io/badge/JavaScript-050a06?style=flat-square&logo=javascript&logoColor=00ff41&labelColor=050a06)
+![Node.js](https://img.shields.io/badge/Node.js-050a06?style=flat-square&logo=node.js&logoColor=00ff41&labelColor=050a06)
+![Express](https://img.shields.io/badge/Express-050a06?style=flat-square&logo=express&logoColor=00ff41&labelColor=050a06)
+![SQL](https://img.shields.io/badge/SQL-050a06?style=flat-square&logo=mysql&logoColor=00ff41&labelColor=050a06)
+![MongoDB](https://img.shields.io/badge/MongoDB-050a06?style=flat-square&logo=mongodb&logoColor=00ff41&labelColor=050a06)
+![LangChain](https://img.shields.io/badge/LangChain-050a06?style=flat-square&logo=langchain&logoColor=00ff41&labelColor=050a06)
+![Ollama](https://img.shields.io/badge/Ollama-050a06?style=flat-square&logo=ollama&logoColor=00ff41&labelColor=050a06)
+![Docker](https://img.shields.io/badge/Docker-050a06?style=flat-square&logo=docker&logoColor=00ff41&labelColor=050a06)
+![Tailscale](https://img.shields.io/badge/Tailscale-050a06?style=flat-square&logo=tailscale&logoColor=00ff41&labelColor=050a06)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-050a06?style=flat-square&logo=kalilinux&logoColor=00ff41&labelColor=050a06)
+![Nmap](https://img.shields.io/badge/Nmap-050a06?style=flat-square&logo=nmap&logoColor=00ff41&labelColor=050a06)
+![Wireshark](https://img.shields.io/badge/Wireshark-050a06?style=flat-square&logo=wireshark&logoColor=00ff41&labelColor=050a06)
+![Metasploit](https://img.shields.io/badge/Metasploit-050a06?style=flat-square&logo=metasploit&logoColor=00ff41&labelColor=050a06)
+![Git](https://img.shields.io/badge/Git-050a06?style=flat-square&logo=git&logoColor=00ff41&labelColor=050a06)
 
 ---
 
@@ -71,6 +75,6 @@ Google Foundations of Cybersecurity · LearnQuest Linux Fundamentals · UC Davis
 
 📩 **DM me to talk security, LLM agents, or homelabs.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-momibat.me-ff8a3d?style=flat)](https://momibat.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-momibat-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/momibat)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:u2025581@giki.edu.pk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-momibat.me-050a06?style=flat-square&labelColor=050a06)](https://momibat.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-momibat-050a06?style=flat-square&logo=linkedin&logoColor=00ff41&labelColor=050a06)](https://www.linkedin.com/in/momibat)
+[![Email](https://img.shields.io/badge/Email-Contact-050a06?style=flat-square&logo=gmail&logoColor=00ff41&labelColor=050a06)](mailto:u2025581@giki.edu.pk)
